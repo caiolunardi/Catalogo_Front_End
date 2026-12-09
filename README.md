@@ -5,6 +5,7 @@ Construa interfaces melhores sem obrigar pessoas ou agentes de IA a redescobrir 
 - **[Método LUX](docs/METODO.md):** critérios de UX, arquitetura, acessibilidade, segurança e testes.
 - **[Índice do catálogo](catalogo/INDICE.md):** navegue por função e abra a ficha da peça.
 - **[Guia de adoção](docs/ADOCAO.md):** confirme compatibilidade, integre e registre evidência.
+- **[Roteiro para revisão independente](docs/REVISAO.md):** o que validar antes de usar em um produto.
 - **[Exemplo local](exemplos/index.html):** confira as seis peças em uma tela sintética.
 
 ## Abrir o exemplo

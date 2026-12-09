@@ -47,12 +47,26 @@ test('CLI rejeita ID ausente, opções desconhecidas e filtros vazios', () => {
     ['search','--funcao',' '], ['search','--formato','xml']]) assert.equal(cli(...args).status, 2);
 });
 test('documentação não tem referências relativas quebradas', () => {
-  for (const path of ['README.md','AGENTS.md','docs/METODO.md','docs/ADOCAO.md','catalogo/INDICE.md',
+  for (const path of ['README.md','AGENTS.md','docs/METODO.md','docs/ADOCAO.md','docs/REVISAO.md','catalogo/INDICE.md',
     ...readdirSync(new URL('catalogo/fichas/', raiz)).map(x => 'catalogo/fichas/' + x)]) {
     for (const match of ler(path).matchAll(/\]\(([^)\s]+)\)/g)) {
       if (/^(?:[a-z]+:|#)/i.test(match[1])) continue;
       const link = match[1].split('#')[0];
       assert.ok(existsSync(new URL(link, new URL(path, raiz))), path + ': ' + link);
     }
+  }
+});
+
+test('tokens de texto no tema padrão têm contraste mínimo de 4,5:1', () => {
+  const tokens = Object.fromEntries([...ler('componentes/lux.css').matchAll(/--lux-([a-z]+):\s*#([0-9a-f]{3}(?:[0-9a-f]{3})?);/g)]
+    .map(([,nome,hex]) => [nome, hex.length === 3 ? [...hex].map(x => x+x).join('') : hex]));
+  function luminancia(hex) {
+    return hex.match(/../g).map(x => parseInt(x,16)/255)
+      .map(x => x <= .04045 ? x/12.92 : ((x+.055)/1.055)**2.4)
+      .reduce((s,x,i) => s+x*[.2126,.7152,.0722][i],0);
+  }
+  for (const [texto,fundo] of [['texto','fundo'],['texto','painel'], ...['info','sucesso','aviso','erro'].map(x => [x,'painel'])]) {
+    const par = [luminancia(tokens[texto]),luminancia(tokens[fundo])];
+    assert.ok((Math.max(...par)+.05)/(Math.min(...par)+.05) >= 4.5, texto+'/'+fundo);
   }
 });
