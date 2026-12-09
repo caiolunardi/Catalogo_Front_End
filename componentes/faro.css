@@ -1,0 +1,27 @@
+:root {
+  --faro-fundo: #f5f7fa;
+  --faro-texto: #17233d;
+  --faro-painel: #fff;
+  --faro-linha: #64748b;
+  --faro-info: #114c84;
+  --faro-sucesso: #17643b;
+  --faro-aviso: #71440e;
+  --faro-erro: #9a2329;
+}
+.faro-cartao, .faro-alerta { border: 1px solid var(--faro-linha); padding: 1rem; border-radius: .6rem; overflow-wrap: anywhere; }
+.faro-cartao { background: var(--faro-painel); color: var(--faro-texto); }
+.faro-alerta { background: var(--faro-painel); border-inline-start: .4rem solid currentColor; }
+.faro-alerta p { margin: .3rem 0 0; }
+.faro-info { color: var(--faro-info); }
+.faro-sucesso { color: var(--faro-sucesso); }
+.faro-aviso { color: var(--faro-aviso); }
+.faro-erro { color: var(--faro-erro); }
+.faro-indicador { display: inline-flex; align-items: center; gap: .5em; }
+.faro-giro { inline-size: 1em; block-size: 1em; border: .18em solid currentColor; border-inline-end-color: transparent; border-radius: 50%; animation: faro-girar .9s linear infinite; }
+.faro-esqueleto { block-size: 1rem; border-radius: .4rem; background: var(--faro-fundo); border: 1px solid var(--faro-linha); }
+.faro-sobreposicao { position: absolute; inset: 0; display: grid; place-items: center; background: var(--faro-painel); color: var(--faro-texto); pointer-events: none; }
+.faro-etapas { padding-inline-start: 1.6rem; overflow-wrap: anywhere; }
+.faro-etapas li { margin-block: .55rem; }
+.faro-etapas strong { display: block; }
+@keyframes faro-girar { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .faro-giro { animation: none; } }

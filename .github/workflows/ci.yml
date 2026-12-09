@@ -1,4 +1,4 @@
-name: LUX CI
+name: FARO CI
 on:
   push:
     branches: [main]

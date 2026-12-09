@@ -1,8 +1,10 @@
-# LUX: método e catálogo frontend
+# FARO: método e catálogo frontend
+
+**FARO** significa **Frontend, Acessibilidade, Reúso e Organização**.
 
 Construa interfaces melhores sem obrigar pessoas ou agentes de IA a redescobrir os mesmos componentes a cada tarefa.
 
-- **[Método LUX](docs/METODO.md):** critérios de UX, arquitetura, acessibilidade, segurança e testes.
+- **[Método FARO](docs/METODO.md):** critérios de UX, arquitetura, acessibilidade, segurança e testes.
 - **[Índice do catálogo](catalogo/INDICE.md):** navegue por função e abra a ficha da peça.
 - **[Guia de adoção](docs/ADOCAO.md):** confirme compatibilidade, integre e registre evidência.
 - **[Roteiro para revisão independente](docs/REVISAO.md):** o que validar antes de usar em um produto.
@@ -16,8 +18,8 @@ Na raiz, rode `python3 -m http.server 8000 --bind 127.0.0.1` e abra `http://127.
 
 Use Node.js 22 ou 24. Não há dependências npm para a CLI ou os testes unitários.
 
-    node ferramentas/lux.mjs search --funcao aviso --tecnologia web-nativa --formato json
-    node ferramentas/lux.mjs show --id lux-alerta
+    node ferramentas/faro.mjs search --funcao aviso --tecnologia web-nativa --formato json
+    node ferramentas/faro.mjs show --id faro-alerta
     npm test
 
 A busca retorna apenas fichas compatíveis com os filtros. Resultado vazio não libera criar nem instalar uma peça automaticamente. Leia o contrato antes de integrar. Os exemplos usam DOM nativo e CSS; o método não impõe stack.

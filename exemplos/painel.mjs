@@ -1,4 +1,4 @@
-import { alerta, cartao, esqueleto, sobreposicao, etapas } from '../componentes/lux.mjs';
+import { alerta, cartao, esqueleto, sobreposicao, etapas } from '../componentes/faro.mjs';
 
 const titulos = ['Receber lote', 'Conferir itens', 'Finalizar conferência'];
 const aviso = document.querySelector('#aviso');

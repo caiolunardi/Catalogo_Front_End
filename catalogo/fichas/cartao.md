@@ -1,8 +1,8 @@
 # Cartão
 
-- ID: `lux-cartao` | versão: 0.1.0 | estado: experimental
+- ID: `faro-cartao` | versão: 0.1.0 | estado: experimental
 - Família: composicao | tecnologia: web-nativa
-- Implementação: [`cartao`](../../componentes/lux.mjs), com [CSS e tokens](../../componentes/lux.css)
+- Implementação: [`cartao`](../../componentes/faro.mjs), com [CSS e tokens](../../componentes/faro.css)
 - Origem: implementação de referência desta edição; sem dependências externas.
 - Licença de redistribuição: a definir pelo mantenedor.
 

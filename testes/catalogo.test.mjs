@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import { itens, buscar, indice } from '../ferramentas/catalogo.mjs';
 const raiz = new URL('../', import.meta.url);
 const ler = caminho => readFileSync(new URL(caminho, raiz), 'utf8');
-const cli = (...args) => spawnSync(process.execPath, ['ferramentas/lux.mjs', ...args],
+const cli = (...args) => spawnSync(process.execPath, ['ferramentas/faro.mjs', ...args],
   { cwd: fileURLToPath(raiz), encoding: 'utf8' });
 
 test('índice versionado reflete a fonte canônica', () => assert.equal(ler('catalogo/INDICE.md'), indice()));
@@ -15,7 +15,7 @@ test('fichas têm ID único, contrato, referência e exportação real', async (
   assert.equal(new Set(itens.map(x => x.id)).size, itens.length);
   assert.equal(new Set(itens.map(x => x.ficha)).size, itens.length);
   for (const item of itens) {
-    assert.match(item.id, /^lux-[a-z-]+$/);
+    assert.match(item.id, /^faro-[a-z-]+$/);
     assert.equal(item.estado, 'experimental');
     assert.match(item.versao, /^\d+\.\d+\.\d+$/);
     assert.ok(item.origem && item.ambiente && item.sinonimos.length);
@@ -27,15 +27,15 @@ test('fichas têm ID único, contrato, referência e exportação real', async (
   }
 });
 test('busca sem acento, por sinônimo e família', () => {
-  assert.deepEqual(buscar({funcao:'  CARTAO '}).map(x => x.id), ['lux-cartao']);
-  assert.deepEqual(buscar({funcao:'aviso', familia:'feedback'}).map(x => x.id), ['lux-alerta']);
+  assert.deepEqual(buscar({funcao:'  CARTAO '}).map(x => x.id), ['faro-cartao']);
+  assert.deepEqual(buscar({funcao:'aviso', familia:'feedback'}).map(x => x.id), ['faro-alerta']);
 });
 test('incompatibilidade nunca alarga o filtro', () => {
   assert.deepEqual(buscar({funcao:'aviso', tecnologia:'outra-stack'}), []);
   assert.deepEqual(buscar({estado:'homologado'}), []);
 });
 test('CLI retorna ficha e busca em JSON', () => {
-  const show = cli('show', '--id', 'lux-alerta', '--formato', 'json');
+  const show = cli('show', '--id', 'faro-alerta', '--formato', 'json');
   assert.equal(show.status, 0, show.stderr);
   assert.match(JSON.parse(show.stdout).contrato, /Variantes/);
   const zero = cli('search', '--funcao', 'não existe', '--formato', 'json');
@@ -58,7 +58,7 @@ test('documentação não tem referências relativas quebradas', () => {
 });
 
 test('tokens de texto no tema padrão têm contraste mínimo de 4,5:1', () => {
-  const tokens = Object.fromEntries([...ler('componentes/lux.css').matchAll(/--lux-([a-z]+):\s*#([0-9a-f]{3}(?:[0-9a-f]{3})?);/g)]
+  const tokens = Object.fromEntries([...ler('componentes/faro.css').matchAll(/--faro-([a-z]+):\s*#([0-9a-f]{3}(?:[0-9a-f]{3})?);/g)]
     .map(([,nome,hex]) => [nome, hex.length === 3 ? [...hex].map(x => x+x).join('') : hex]));
   function luminancia(hex) {
     return hex.match(/../g).map(x => parseInt(x,16)/255)

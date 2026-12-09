@@ -4,7 +4,7 @@ import { buscar, itens } from './catalogo.mjs';
 
 function main([comando, ...args]) {
   if (!comando || comando === '--help') {
-    console.log('lux search [--funcao termo] [--familia nome] [--tecnologia nome] [--estado nome] [--formato json]\nlux show --id identificador [--formato json]');
+    console.log('faro search [--funcao termo] [--familia nome] [--tecnologia nome] [--estado nome] [--formato json]\nlux show --id identificador [--formato json]');
     return;
   }
   if (comando !== 'search' && comando !== 'show') throw new Error('Comando desconhecido.');
