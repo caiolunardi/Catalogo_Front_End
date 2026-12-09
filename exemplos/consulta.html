@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FARO | Consulta de lotes (exemplo)</title>
+  <link rel="stylesheet" href="../componentes/faro.css">
+  <link rel="stylesheet" href="./consulta.css">
+  <script type="module" src="./consulta.mjs"></script>
+</head>
+<body>
+  <main>
+    <h1>Consultar lotes</h1>
+    <p>Exemplo da <a href="../docs/RECEITAS.md">receita de tela de consulta</a>. Dados fictícios; nada é enviado.</p>
+    <search>
+      <form id="busca" novalidate>
+        <label for="termo">Código ou nome do lote</label>
+        <p id="termo-ajuda" class="ajuda">Ex.: L-1024 ou "parafusos".</p>
+        <input id="termo" name="termo" type="search" aria-describedby="termo-ajuda" autocomplete="off">
+        <p id="termo-erro" class="erro-campo" hidden></p>
+        <label class="simulacao"><input type="checkbox" id="falhar"> Simular falha de rede na próxima busca</label>
+        <button id="buscar">Buscar</button>
+      </form>
+    </search>
+    <div id="situacao" class="situacao" role="status" aria-atomic="true"></div>
+    <section aria-labelledby="titulo-resultados">
+      <h2 id="titulo-resultados">Resultados</h2>
+      <div id="resultados"></div>
+    </section>
+  </main>
+</body>
+</html>

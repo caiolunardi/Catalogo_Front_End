@@ -6,10 +6,13 @@
     "sinonimos": [
       "alert",
       "aviso",
-      "mensagem"
+      "mensagem",
+      "erro",
+      "sucesso",
+      "notificação"
     ],
     "tecnologia": "web-nativa",
-    "versao": "0.1.0",
+    "versao": "0.2.0",
     "estado": "experimental",
     "ficha": "catalogo/fichas/alerta.md",
     "implementacao": "componentes/faro.mjs",
@@ -25,10 +28,12 @@
     "familia": "composicao",
     "sinonimos": [
       "card",
-      "painel"
+      "painel",
+      "seção",
+      "grupo"
     ],
     "tecnologia": "web-nativa",
-    "versao": "0.1.0",
+    "versao": "0.2.0",
     "estado": "experimental",
     "ficha": "catalogo/fichas/cartao.md",
     "implementacao": "componentes/faro.mjs",
@@ -44,10 +49,12 @@
     "familia": "feedback",
     "sinonimos": [
       "spinner",
-      "carregamento"
+      "carregamento",
+      "loading",
+      "carregando"
     ],
     "tecnologia": "web-nativa",
-    "versao": "0.1.0",
+    "versao": "0.2.0",
     "estado": "experimental",
     "ficha": "catalogo/fichas/indicador.md",
     "implementacao": "componentes/faro.mjs",
@@ -63,7 +70,9 @@
     "familia": "feedback",
     "sinonimos": [
       "skeleton",
-      "placeholder"
+      "placeholder",
+      "carregamento",
+      "loading skeleton"
     ],
     "tecnologia": "web-nativa",
     "versao": "0.1.0",
@@ -82,10 +91,12 @@
     "familia": "feedback",
     "sinonimos": [
       "loading overlay",
-      "sobreposição"
+      "sobreposição",
+      "carregamento",
+      "overlay"
     ],
     "tecnologia": "web-nativa",
-    "versao": "0.1.0",
+    "versao": "0.2.0",
     "estado": "experimental",
     "ficha": "catalogo/fichas/sobreposicao.md",
     "implementacao": "componentes/faro.mjs",
@@ -102,10 +113,12 @@
     "sinonimos": [
       "loading steps",
       "progresso",
-      "lista de etapas"
+      "lista de etapas",
+      "stepper",
+      "passos"
     ],
     "tecnologia": "web-nativa",
-    "versao": "0.1.0",
+    "versao": "0.2.0",
     "estado": "experimental",
     "ficha": "catalogo/fichas/etapas.md",
     "implementacao": "componentes/faro.mjs",
