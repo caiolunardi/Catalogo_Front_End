@@ -3,8 +3,8 @@ import { parseArgs } from 'node:util';
 import { buscar, itens } from './catalogo.mjs';
 
 function main([comando, ...args]) {
-  if (!comando || comando === '--help') {
-    console.log('faro search [--funcao termo] [--familia nome] [--tecnologia nome] [--estado nome] [--formato json]\nlux show --id identificador [--formato json]');
+  if (!comando || ['--help', '-h', 'help'].includes(comando)) {
+    console.log('faro search [--funcao termo] [--familia nome] [--tecnologia nome] [--estado nome] [--formato json]\nfaro show --id identificador [--formato json]');
     return;
   }
   if (comando !== 'search' && comando !== 'show') throw new Error('Comando desconhecido.');
@@ -23,7 +23,9 @@ function main([comando, ...args]) {
   }
   const resultados = buscar(filtros);
   console.log(formato === 'json' ? JSON.stringify({ total: resultados.length, resultados }) :
-    resultados.length ? resultados.map(x => [x.id, x.nome, x.tecnologia, x.estado, x.ficha].join(' · ')).join('\n') : 'Nenhum componente compatível encontrado.');
+    resultados.length ? resultados.map(x => [x.id, x.nome, x.tecnologia, x.estado, x.ficha].join(' · ')).join('\n') :
+      'Nenhum componente compatível encontrado.\nSem peça compatível com esses filtros (função, família, tecnologia ou estado): veja docs/RECEITAS.md (telas e estados) e registre ' +
+      'a decisão de adaptar ou criar conforme docs/ADOCAO.md. O filtro não foi alargado.');
 }
 try { main(process.argv.slice(2)); }
 catch (erro) { console.error(erro.message); process.exitCode = 2; }

@@ -1,6 +1,6 @@
 # FARO: método de engenharia frontend e UX
 
-Edição pública do método 1.1. Aplica-se a interfaces de qualquer stack. O projeto consumidor mantém sua identidade visual e suas regras de negócio. Uma norma define expectativas; a conformidade depende das evidências do produto.
+Edição pública do método **1.2**, aprovada pelo mantenedor em 9 de dezembro de 2026, conforme FARO-114. Esta revisão incorpora FARO-037, FARO-038 e FARO-094; o aceite do método não homologa componentes nem consumidores. Aplica-se a interfaces de qualquer stack. O projeto consumidor mantém sua identidade visual e suas regras de negócio. Uma norma define expectativas; a conformidade depende das evidências do produto.
 
 ## Interpretação e critério de prova
 - **OBRIGATÓRIO**: atender quando aplicável; registrar inaplicabilidade ou exceção.
@@ -42,11 +42,13 @@ Edição pública do método 1.1. Aplica-se a interfaces de qualquer stack. O pr
 - **FARO-034 [OBRIGATÓRIO]** — Alvos de ponteiro WCAG 2.2 AA com 24×24 CSS px ou exceções previstas; **recomendado** ~44×44 para ações importantes.
 - **FARO-035 [OBRIGATÓRIO]** — Zoom, reflow e adaptação sem perda da informação/ação essencial nos limites WCAG aplicáveis; estratégia explícita para tabelas.
 - **FARO-036 [OBRIGATÓRIO]** — Combinar teste automático e manual (teclado e leitores de tela quando relevantes); axe/Lighthouse não comprovam conformidade integral.
+- **FARO-037 [OBRIGATÓRIO]** — Mensagens de status (carregando, contagem de resultados, nenhum resultado, erro, sucesso) são anunciadas sem mover o foco (WCAG 2.2, 4.1.3), por uma região viva presente antes da mensagem; `alert` só para o que exige atenção imediata.
+- **FARO-038 [OBRIGATÓRIO]** — Componente que recebe foco não fica totalmente encoberto por conteúdo do autor (sobreposições, cabeçalhos fixos, banners) (WCAG 2.2, 2.4.11); conteúdo coberto e inativo fica inerte.
 
 ## 5. Navegação e arquitetura da informação
 - **FARO-040 [OBRIGATÓRIO]** — Menus, grupos e conceitos refletem a atividade e linguagem do público-alvo.
 - **FARO-041 [OBRIGATÓRIO]** — Deixar identificáveis página atual, opções e retorno.
-- **FARO-042 [OBRIGATÓRIO]** — Sidebar, abas, breadcrumbs e outros padrões mantém comportamento consistente e seleção semântica.
+- **FARO-042 [OBRIGATÓRIO]** — Sidebar, abas, breadcrumbs e outros padrões mantêm comportamento consistente e seleção semântica.
 - **FARO-043 [RECOMENDADO]** — Usar divulgação progressiva sem ocultar função essencial.
 - **FARO-044 [CONDICIONAL]** — Modos alternativos da mesma tarefa preservam acesso às funções e estados relevantes.
 
@@ -81,6 +83,7 @@ Edição pública do método 1.1. Aplica-se a interfaces de qualquer stack. O pr
 - **FARO-091 [OBRIGATÓRIO]** — Ações claras, sem ambiguidade; evitar rótulos genéricos sem contexto.
 - **FARO-092 [CONDICIONAL]** — Ajuda contextual quando complexidade ou consequências justificarem.
 - **FARO-093 [OBRIGATÓRIO]** — Diferenciar estado vazio, filtro sem resultado, erro e falta de permissão.
+- **FARO-094 [OBRIGATÓRIO]** — Cada estado (carregamento, vazio, nenhum resultado, erro, sem permissão, sucesso) tem texto específico, ação de saída quando existir e anúncio definido; aplicação prática nas [receitas](RECEITAS.md).
 
 ## 11. Testes de componentes, páginas e jornadas
 - **FARO-100 [OBRIGATÓRIO]** — Testar contrato de componentes amplamente reutilizados, incluindo estados e casos negativos.
@@ -94,7 +97,7 @@ Edição pública do método 1.1. Aplica-se a interfaces de qualquer stack. O pr
 - **FARO-108 [OBRIGATÓRIO]** — Verificar em **cada consumidor** importação real, props/dados, composição, CSS/tema, ordem de Tab e foco entre componentes, responsividade, estados e ligações com os fluxos. Uma homologação de componente não equivale a homologação automática de página ou jornada.
 - **FARO-109 [OBRIGATÓRIO]** — Reabrir provas afetadas por mudança em código, contrato, variante, contexto, estilo, foco, dados, segurança ou regressão; selecionar retestes por matriz de impacto e risco, sem multiplicar cegamente todas as páginas × viewports. Preservar verificações críticas de acessibilidade, autorização e fluxo de negócio. Registrar evidências herdadas, testes novos e lacunas separadamente.
 
-**Aplicação prática:** [guia de adoção e ficha de evidência](ADOCAO.md). Os itens FARO-100–109 coexistem com FARO-030–036, FARO-080–083 e FARO-113; reuso **nunca** dispensa segurança, leitor de tela quando pertinente, nem aceite humano de diferenças relevantes.
+**Aplicação prática:** [guia de adoção e ficha de evidência](ADOCAO.md). Os itens FARO-100–109 coexistem com FARO-030–038, FARO-080–083 e FARO-113; reuso **nunca** dispensa segurança, leitor de tela quando pertinente, nem aceite humano de diferenças relevantes.
 
 ## 12. Governança, proporcionalidade e exceções
 - **FARO-110 [OBRIGATÓRIO]** — Diferenciar protótipos e sistemas operacionais, com verificação proporcional ao risco.
@@ -106,7 +109,7 @@ Edição pública do método 1.1. Aplica-se a interfaces de qualquer stack. O pr
 ## Sequência de adoção
 
 1. Defina tarefa, público, risco e contratos.
-2. Consulte o catálogo e registre o que será reutilizado, adaptado ou criado.
+2. Consulte o catálogo e as [receitas de tela](RECEITAS.md) e registre o que será reutilizado, adaptado ou criado.
 3. Verifique componentes compartilhados, composição das páginas e jornadas completas.
 4. Priorize remediações por impacto e registre o aceite e as lacunas.
 

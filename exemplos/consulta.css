@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 1rem/1.5 system-ui, sans-serif; color: var(--faro-texto); background: var(--faro-fundo); }
+main { max-inline-size: 46rem; padding: 1rem; margin-inline: auto; overflow-wrap: anywhere; }
+a { color: var(--faro-info); }
+form { display: grid; gap: .5rem; justify-items: start; }
+label { font-weight: 600; }
+.ajuda, .erro-campo { margin: 0; }
+.erro-campo { color: var(--faro-erro); font-weight: 600; }
+input[type=search] { inline-size: 100%; min-block-size: 2.75rem; padding: .5rem; font: inherit; border: 1px solid var(--faro-linha); border-radius: .4rem; background: var(--faro-painel); color: var(--faro-texto); }
+input[aria-invalid=true] { border: 2px solid var(--faro-erro); }
+.simulacao { font-weight: 400; display: flex; gap: .5rem; align-items: center; }
+.simulacao input { inline-size: 1.5rem; block-size: 1.5rem; }
+button { min-block-size: 2.75rem; padding: .5rem 1rem; font: inherit; border-radius: .4rem; border: 2px solid var(--faro-info); background: var(--faro-info); color: white; }
+button[aria-disabled=true] { background: var(--faro-fundo); color: var(--faro-texto); }
+:focus-visible { outline: 3px solid var(--faro-texto); outline-offset: 3px; }
+.situacao { min-block-size: 1.5rem; margin-block: 1rem; }
+.lista { list-style: none; padding: 0; display: grid; gap: .75rem; }
+.lista p, .vazio p { margin: .25rem 0 0; }
+.faro-esqueleto { margin-block: .5rem; }
