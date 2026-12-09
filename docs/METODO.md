@@ -1,6 +1,6 @@
 # FARO: método de engenharia frontend e UX
 
-Edição pública do método 1.2 (proposta: acrescenta FARO-037, FARO-038 e FARO-094; aguarda aceite do mantenedor conforme FARO-114; a 1.1 continua sendo a última versão aceita). Aplica-se a interfaces de qualquer stack. O projeto consumidor mantém sua identidade visual e suas regras de negócio. Uma norma define expectativas; a conformidade depende das evidências do produto.
+Edição pública do método **1.2**, aprovada pelo mantenedor em 9 de dezembro de 2026, conforme FARO-114. Esta revisão incorpora FARO-037, FARO-038 e FARO-094; o aceite do método não homologa componentes nem consumidores. Aplica-se a interfaces de qualquer stack. O projeto consumidor mantém sua identidade visual e suas regras de negócio. Uma norma define expectativas; a conformidade depende das evidências do produto.
 
 ## Interpretação e critério de prova
 - **OBRIGATÓRIO**: atender quando aplicável; registrar inaplicabilidade ou exceção.
