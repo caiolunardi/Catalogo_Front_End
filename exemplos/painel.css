@@ -1,0 +1,8 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 1rem/1.5 system-ui, sans-serif; color: var(--lux-texto); background: var(--lux-fundo); }
+main { max-inline-size: 46rem; padding: 1rem; margin-inline: auto; overflow-wrap: anywhere; }
+main > div { margin-block: 1rem; }
+#carga { position: relative; min-block-size: 3.5rem; padding: .75rem; }
+#avancar { min-block-size: 2.75rem; padding: .5rem 1rem; font: inherit; border-radius: .4rem; border: 2px solid var(--lux-info); background: var(--lux-info); color: white; }
+#avancar:disabled { color: var(--lux-texto); background: var(--lux-fundo); }
+#avancar:focus-visible { outline: 3px solid var(--lux-texto); outline-offset: 3px; }

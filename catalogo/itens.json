@@ -1,0 +1,118 @@
+[
+  {
+    "id": "lux-alerta",
+    "nome": "Alerta",
+    "familia": "feedback",
+    "sinonimos": [
+      "alert",
+      "aviso",
+      "mensagem"
+    ],
+    "tecnologia": "web-nativa",
+    "versao": "0.1.0",
+    "estado": "experimental",
+    "ficha": "catalogo/fichas/alerta.md",
+    "implementacao": "componentes/lux.mjs",
+    "exportacao": "alerta",
+    "tema": "componentes/lux.css",
+    "origem": "Implementação de referência desta edição",
+    "ambiente": "Browser com DOM e módulos ES",
+    "dependencias": []
+  },
+  {
+    "id": "lux-cartao",
+    "nome": "Cartão",
+    "familia": "composicao",
+    "sinonimos": [
+      "card",
+      "painel"
+    ],
+    "tecnologia": "web-nativa",
+    "versao": "0.1.0",
+    "estado": "experimental",
+    "ficha": "catalogo/fichas/cartao.md",
+    "implementacao": "componentes/lux.mjs",
+    "exportacao": "cartao",
+    "tema": "componentes/lux.css",
+    "origem": "Implementação de referência desta edição",
+    "ambiente": "Browser com DOM e módulos ES",
+    "dependencias": []
+  },
+  {
+    "id": "lux-indicador",
+    "nome": "Indicador de carregamento",
+    "familia": "feedback",
+    "sinonimos": [
+      "spinner",
+      "carregamento"
+    ],
+    "tecnologia": "web-nativa",
+    "versao": "0.1.0",
+    "estado": "experimental",
+    "ficha": "catalogo/fichas/indicador.md",
+    "implementacao": "componentes/lux.mjs",
+    "exportacao": "indicador",
+    "tema": "componentes/lux.css",
+    "origem": "Implementação de referência desta edição",
+    "ambiente": "Browser com DOM e módulos ES",
+    "dependencias": []
+  },
+  {
+    "id": "lux-esqueleto",
+    "nome": "Esqueleto de carregamento",
+    "familia": "feedback",
+    "sinonimos": [
+      "skeleton",
+      "placeholder"
+    ],
+    "tecnologia": "web-nativa",
+    "versao": "0.1.0",
+    "estado": "experimental",
+    "ficha": "catalogo/fichas/esqueleto.md",
+    "implementacao": "componentes/lux.mjs",
+    "exportacao": "esqueleto",
+    "tema": "componentes/lux.css",
+    "origem": "Implementação de referência desta edição",
+    "ambiente": "Browser com DOM e módulos ES",
+    "dependencias": []
+  },
+  {
+    "id": "lux-sobreposicao",
+    "nome": "Sobreposição de carregamento",
+    "familia": "feedback",
+    "sinonimos": [
+      "loading overlay",
+      "sobreposição"
+    ],
+    "tecnologia": "web-nativa",
+    "versao": "0.1.0",
+    "estado": "experimental",
+    "ficha": "catalogo/fichas/sobreposicao.md",
+    "implementacao": "componentes/lux.mjs",
+    "exportacao": "sobreposicao",
+    "tema": "componentes/lux.css",
+    "origem": "Implementação de referência desta edição",
+    "ambiente": "Browser com DOM e módulos ES",
+    "dependencias": []
+  },
+  {
+    "id": "lux-etapas",
+    "nome": "Etapas de processamento",
+    "familia": "feedback",
+    "sinonimos": [
+      "loading steps",
+      "progresso",
+      "lista de etapas"
+    ],
+    "tecnologia": "web-nativa",
+    "versao": "0.1.0",
+    "estado": "experimental",
+    "ficha": "catalogo/fichas/etapas.md",
+    "implementacao": "componentes/lux.mjs",
+    "exportacao": "etapas",
+    "tema": "componentes/lux.css",
+    "origem": "Implementação de referência desta edição",
+    "ambiente": "Browser com DOM e módulos ES",
+    "dependencias": []
+  }
+]

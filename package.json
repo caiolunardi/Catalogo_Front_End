@@ -1,0 +1,14 @@
+{
+  "name": "lux-catalogo-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test testes/catalogo.test.mjs && node ferramentas/integridade.mjs",
+    "test:browser": "node testes/navegador.mjs",
+    "index": "node ferramentas/gerar-indice.mjs && node ferramentas/integridade.mjs --gerar"
+  }
+}
