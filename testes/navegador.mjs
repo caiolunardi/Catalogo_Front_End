@@ -12,25 +12,25 @@ const browser = process.env.CHROME_BIN ?? ['google-chrome', 'chromium', 'chromiu
 if (!browser) throw new Error('Chrome/Chromium não encontrado; configure CHROME_BIN.');
 const arquivos = new Map([
   ['/exemplos/index.html', 'text/html; charset=utf-8'], ['/exemplos/painel.mjs', 'text/javascript'],
-  ['/exemplos/painel.css', 'text/css'], ['/componentes/lux.mjs', 'text/javascript'],
-  ['/componentes/lux.css', 'text/css'], ['/teste.mjs', 'text/javascript']
+  ['/exemplos/painel.css', 'text/css'], ['/componentes/faro.mjs', 'text/javascript'],
+  ['/componentes/faro.css', 'text/css'], ['/teste.mjs', 'text/javascript']
 ]);
 const teste = [
-  "import { alerta, etapas } from '/componentes/lux.mjs';",
+  "import { alerta, etapas } from '/componentes/faro.mjs';",
   "const check=(ok, msg)=>{ if(!ok) throw new Error(msg); };",
   "try {",
   "const btn=document.getElementById('avancar');",
   "const aviso=document.getElementById('aviso');",
   "check(aviso.getAttribute('role')==='status' && aviso.textContent.includes('andamento'), 'estado inicial');",
-  "check(document.querySelectorAll('.lux-etapas li').length===3, 'etapas');",
-  "check(document.querySelector('.lux-esqueleto').getAttribute('aria-hidden')==='true', 'esqueleto');",
-  "check(document.querySelector('.lux-sobreposicao .lux-indicador[role=status]'), 'sobreposição');",
-  "check(getComputedStyle(document.querySelector('.lux-sobreposicao')).position==='absolute', 'CSS da sobreposição');",
+  "check(document.querySelectorAll('.faro-etapas li').length===3, 'etapas');",
+  "check(document.querySelector('.faro-esqueleto').getAttribute('aria-hidden')==='true', 'esqueleto');",
+  "check(document.querySelector('.faro-sobreposicao .faro-indicador[role=status]'), 'sobreposição');",
+  "check(getComputedStyle(document.querySelector('.faro-sobreposicao')).position==='absolute', 'CSS da sobreposição');",
   "check(document.documentElement.scrollWidth <= innerWidth, 'overflow horizontal');",
   "btn.focus(); check(document.activeElement===btn, 'foco inicial');",
-  "btn.click(); check(document.querySelectorAll('.lux-etapas strong')[0].textContent==='Concluída', 'transição');",
+  "btn.click(); check(document.querySelectorAll('.faro-etapas strong')[0].textContent==='Concluída', 'transição');",
   "btn.click(); btn.click(); check(btn.disabled && aviso.textContent.includes('Conferência concluída'), 'estado final');",
-  "check(document.activeElement===aviso && !document.querySelector('.lux-sobreposicao'), 'foco e fim da carga');",
+  "check(document.activeElement===aviso && !document.querySelector('.faro-sobreposicao'), 'foco e fim da carga');",
   "check(getComputedStyle(aviso.firstElementChild).color==='rgb(23, 100, 59)', 'token de sucesso');",
   "check(alerta({titulo:'Teste', mensagem:'Texto com sinais < >'}).querySelector('p').textContent==='Texto com sinais < >', 'texto preservado');",
   "try { etapas([{titulo:'Teste', estado:'indefinido'}]); throw Error('estado não rejeitado'); } catch (e) { check(e instanceof RangeError, 'validação de estado'); }",
@@ -38,7 +38,7 @@ const teste = [
   "} catch (err) { document.body.dataset.teste='falhou'; document.body.dataset.motivo=err.message; }"
 ].join('\n');
 
-const perfil = await mkdtemp(join(tmpdir(), 'lux-browser-'));
+const perfil = await mkdtemp(join(tmpdir(), 'faro-browser-'));
 const servidor = createServer(async (req, res) => {
   const path = req.url;
   if (!arquivos.has(path)) { res.writeHead(404).end(); return; }

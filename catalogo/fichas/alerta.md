@@ -1,8 +1,8 @@
 # Alerta
 
-- ID: `lux-alerta` | versão: 0.1.0 | estado: experimental
+- ID: `faro-alerta` | versão: 0.1.0 | estado: experimental
 - Família: feedback | tecnologia: web-nativa
-- Implementação: [`alerta`](../../componentes/lux.mjs), com [CSS e tokens](../../componentes/lux.css)
+- Implementação: [`alerta`](../../componentes/faro.mjs), com [CSS e tokens](../../componentes/faro.css)
 - Origem: implementação de referência desta edição; sem dependências externas.
 - Licença de redistribuição: a definir pelo mantenedor.
 

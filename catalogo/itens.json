@@ -1,6 +1,6 @@
 [
   {
-    "id": "lux-alerta",
+    "id": "faro-alerta",
     "nome": "Alerta",
     "familia": "feedback",
     "sinonimos": [
@@ -12,15 +12,15 @@
     "versao": "0.1.0",
     "estado": "experimental",
     "ficha": "catalogo/fichas/alerta.md",
-    "implementacao": "componentes/lux.mjs",
+    "implementacao": "componentes/faro.mjs",
     "exportacao": "alerta",
-    "tema": "componentes/lux.css",
+    "tema": "componentes/faro.css",
     "origem": "Implementação de referência desta edição",
     "ambiente": "Browser com DOM e módulos ES",
     "dependencias": []
   },
   {
-    "id": "lux-cartao",
+    "id": "faro-cartao",
     "nome": "Cartão",
     "familia": "composicao",
     "sinonimos": [
@@ -31,15 +31,15 @@
     "versao": "0.1.0",
     "estado": "experimental",
     "ficha": "catalogo/fichas/cartao.md",
-    "implementacao": "componentes/lux.mjs",
+    "implementacao": "componentes/faro.mjs",
     "exportacao": "cartao",
-    "tema": "componentes/lux.css",
+    "tema": "componentes/faro.css",
     "origem": "Implementação de referência desta edição",
     "ambiente": "Browser com DOM e módulos ES",
     "dependencias": []
   },
   {
-    "id": "lux-indicador",
+    "id": "faro-indicador",
     "nome": "Indicador de carregamento",
     "familia": "feedback",
     "sinonimos": [
@@ -50,15 +50,15 @@
     "versao": "0.1.0",
     "estado": "experimental",
     "ficha": "catalogo/fichas/indicador.md",
-    "implementacao": "componentes/lux.mjs",
+    "implementacao": "componentes/faro.mjs",
     "exportacao": "indicador",
-    "tema": "componentes/lux.css",
+    "tema": "componentes/faro.css",
     "origem": "Implementação de referência desta edição",
     "ambiente": "Browser com DOM e módulos ES",
     "dependencias": []
   },
   {
-    "id": "lux-esqueleto",
+    "id": "faro-esqueleto",
     "nome": "Esqueleto de carregamento",
     "familia": "feedback",
     "sinonimos": [
@@ -69,15 +69,15 @@
     "versao": "0.1.0",
     "estado": "experimental",
     "ficha": "catalogo/fichas/esqueleto.md",
-    "implementacao": "componentes/lux.mjs",
+    "implementacao": "componentes/faro.mjs",
     "exportacao": "esqueleto",
-    "tema": "componentes/lux.css",
+    "tema": "componentes/faro.css",
     "origem": "Implementação de referência desta edição",
     "ambiente": "Browser com DOM e módulos ES",
     "dependencias": []
   },
   {
-    "id": "lux-sobreposicao",
+    "id": "faro-sobreposicao",
     "nome": "Sobreposição de carregamento",
     "familia": "feedback",
     "sinonimos": [
@@ -88,15 +88,15 @@
     "versao": "0.1.0",
     "estado": "experimental",
     "ficha": "catalogo/fichas/sobreposicao.md",
-    "implementacao": "componentes/lux.mjs",
+    "implementacao": "componentes/faro.mjs",
     "exportacao": "sobreposicao",
-    "tema": "componentes/lux.css",
+    "tema": "componentes/faro.css",
     "origem": "Implementação de referência desta edição",
     "ambiente": "Browser com DOM e módulos ES",
     "dependencias": []
   },
   {
-    "id": "lux-etapas",
+    "id": "faro-etapas",
     "nome": "Etapas de processamento",
     "familia": "feedback",
     "sinonimos": [
@@ -108,9 +108,9 @@
     "versao": "0.1.0",
     "estado": "experimental",
     "ficha": "catalogo/fichas/etapas.md",
-    "implementacao": "componentes/lux.mjs",
+    "implementacao": "componentes/faro.mjs",
     "exportacao": "etapas",
-    "tema": "componentes/lux.css",
+    "tema": "componentes/faro.css",
     "origem": "Implementação de referência desta edição",
     "ambiente": "Browser com DOM e módulos ES",
     "dependencias": []

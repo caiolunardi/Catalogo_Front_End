@@ -7,7 +7,7 @@ function criar(tag, classe, texto) {
 
 export function alerta({ titulo, mensagem, variante = 'info', urgente = false }) {
   if (!['info', 'sucesso', 'aviso', 'erro'].includes(variante)) throw new RangeError('Variante inválida.');
-  const caixa = criar('div', 'lux-alerta lux-' + variante);
+  const caixa = criar('div', 'faro-alerta faro-' + variante);
   caixa.setAttribute('role', urgente ? 'alert' : 'status');
   caixa.append(criar('strong', '', titulo), criar('p', '', mensagem));
   return caixa;
@@ -16,32 +16,32 @@ export function alerta({ titulo, mensagem, variante = 'info', urgente = false })
 export function cartao({ titulo, conteudo, nivel = 2 }) {
   if (!Number.isInteger(nivel) || nivel < 2 || nivel > 6) throw new RangeError('Nível de título inválido.');
   if (!(conteudo instanceof Node)) throw new TypeError('Forneça um nó como conteúdo.');
-  const caixa = criar('div', 'lux-cartao');
+  const caixa = criar('div', 'faro-cartao');
   caixa.append(criar('h' + nivel, '', titulo), conteudo);
   return caixa;
 }
 
 function giro() {
-  const no = criar('span', 'lux-giro');
+  const no = criar('span', 'faro-giro');
   no.setAttribute('aria-hidden', 'true');
   return no;
 }
 
 export function indicador({ rotulo = 'Carregando' } = {}) {
-  const no = criar('span', 'lux-indicador');
+  const no = criar('span', 'faro-indicador');
   no.setAttribute('role', 'status');
   no.append(giro(), criar('span', '', rotulo));
   return no;
 }
 
 export function esqueleto() {
-  const no = criar('div', 'lux-esqueleto');
+  const no = criar('div', 'faro-esqueleto');
   no.setAttribute('aria-hidden', 'true');
   return no;
 }
 
 export function sobreposicao({ rotulo = 'Processando' } = {}) {
-  const no = criar('div', 'lux-sobreposicao');
+  const no = criar('div', 'faro-sobreposicao');
   no.append(indicador({ rotulo }));
   return no;
 }
@@ -50,7 +50,7 @@ const nomesEstado = new Map([['pendente','Pendente'], ['executando','Em andament
   ['concluida','Concluída'], ['falhou','Falhou']]);
 
 export function etapas(itens) {
-  const lista = criar('ol', 'lux-etapas');
+  const lista = criar('ol', 'faro-etapas');
   for (const { titulo, estado } of itens) {
     if (!nomesEstado.has(estado)) throw new RangeError('Estado de etapa inválido.');
     const no = criar('li');

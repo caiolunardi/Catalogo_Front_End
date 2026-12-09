@@ -1,8 +1,8 @@
 # Esqueleto de carregamento
 
-- ID: `lux-esqueleto` | versão: 0.1.0 | estado: experimental
+- ID: `faro-esqueleto` | versão: 0.1.0 | estado: experimental
 - Família: feedback | tecnologia: web-nativa
-- Implementação: [`esqueleto`](../../componentes/lux.mjs), com [CSS e tokens](../../componentes/lux.css)
+- Implementação: [`esqueleto`](../../componentes/faro.mjs), com [CSS e tokens](../../componentes/faro.css)
 - Origem: implementação de referência desta edição; sem dependências externas.
 - Licença de redistribuição: a definir pelo mantenedor.
 

@@ -1,8 +1,8 @@
 # Indicador de carregamento
 
-- ID: `lux-indicador` | versão: 0.1.0 | estado: experimental
+- ID: `faro-indicador` | versão: 0.1.0 | estado: experimental
 - Família: feedback | tecnologia: web-nativa
-- Implementação: [`indicador`](../../componentes/lux.mjs), com [CSS e tokens](../../componentes/lux.css)
+- Implementação: [`indicador`](../../componentes/faro.mjs), com [CSS e tokens](../../componentes/faro.css)
 - Origem: implementação de referência desta edição; sem dependências externas.
 - Licença de redistribuição: a definir pelo mantenedor.
 
